@@ -1,0 +1,74 @@
+body{
+
+margin:0;
+
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(
+-45deg,
+#020617,
+#0f172a,
+#1e1b4b,
+#7c3aed,
+#06b6d4);
+
+background-size:500% 500%;
+
+animation:bgMove 12s ease infinite;
+
+overflow:hidden;
+}
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:400px;
+height:400px;
+
+background:#06b6d4;
+
+filter:blur(180px);
+
+top:-100px;
+left:-100px;
+
+opacity:.25;
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:400px;
+height:400px;
+
+background:#7c3aed;
+
+filter:blur(180px);
+
+bottom:-100px;
+right:-100px;
+
+opacity:.25;
+}
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+}
